@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:36:03.307206+09:00",
+  "updated_at": "2026-11-30T15:09:32.048590+09:00",
   "source": "oliveyoung.co.kr",
   "total_brands": 10,
   "brands": [
@@ -24,19 +24,19 @@
     {
       "brand": "넘버즈인",
       "code": "A003477",
-      "likes": 27830,
+      "likes": 27866,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003477"
     },
     {
       "brand": "메디힐",
       "code": "A000688",
-      "likes": 39923,
+      "likes": null,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000688"
     },
     {
       "brand": "아누아",
       "code": "A003377",
-      "likes": 23934,
+      "likes": null,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003377"
     },
     {
@@ -48,19 +48,19 @@
     {
       "brand": "닥터지",
       "code": "A000627",
-      "likes": 29825,
+      "likes": null,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000627"
     },
     {
       "brand": "메디큐브",
       "code": "A001925",
-      "likes": 15552,
+      "likes": null,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001925"
     },
     {
       "brand": "브링그린",
       "code": "A002253",
-      "likes": 29592,
+      "likes": null,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002253"
     }
   ]
