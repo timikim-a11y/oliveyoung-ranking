@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:50:28.759011+09:00",
+  "updated_at": "2026-12-07T15:13:36.551159+09:00",
   "source": "oliveyoung.co.kr",
   "total_brands": 10,
   "brands": [
@@ -60,7 +60,7 @@
     {
       "brand": "브링그린",
       "code": "A002253",
-      "likes": null,
+      "likes": 29730,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002253"
     }
   ]
