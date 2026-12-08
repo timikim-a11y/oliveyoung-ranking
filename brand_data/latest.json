@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T15:13:36.551159+09:00",
+  "updated_at": "2026-12-08T18:49:28.763670+09:00",
   "source": "oliveyoung.co.kr",
   "total_brands": 10,
   "brands": [
     {
       "brand": "마녀공장",
       "code": "A001924",
-      "likes": null,
+      "likes": 27703,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001924"
     },
     {
@@ -18,7 +18,7 @@
     {
       "brand": "메이크프렘",
       "code": "A002310",
-      "likes": null,
+      "likes": 11375,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002310"
     },
     {
@@ -30,13 +30,13 @@
     {
       "brand": "메디힐",
       "code": "A000688",
-      "likes": null,
+      "likes": 40115,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000688"
     },
     {
       "brand": "아누아",
       "code": "A003377",
-      "likes": null,
+      "likes": 24239,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003377"
     },
     {
@@ -48,7 +48,7 @@
     {
       "brand": "닥터지",
       "code": "A000627",
-      "likes": null,
+      "likes": 29904,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000627"
     },
     {
@@ -60,7 +60,7 @@
     {
       "brand": "브링그린",
       "code": "A002253",
-      "likes": 29730,
+      "likes": 29739,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002253"
     }
   ]
