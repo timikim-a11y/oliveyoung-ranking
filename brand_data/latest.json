@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-13T20:42:58.522451+09:00",
+  "updated_at": "2026-12-14T21:26:39.002537+09:00",
   "source": "oliveyoung.co.kr",
   "total_brands": 10,
   "brands": [
     {
       "brand": "마녀공장",
       "code": "A001924",
-      "likes": null,
+      "likes": 27701,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001924"
     },
     {
       "brand": "비플레인",
       "code": "A002833",
-      "likes": null,
+      "likes": 11806,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002833"
     },
     {
@@ -36,7 +36,7 @@
     {
       "brand": "아누아",
       "code": "A003377",
-      "likes": null,
+      "likes": 24332,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003377"
     },
     {
@@ -48,13 +48,13 @@
     {
       "brand": "닥터지",
       "code": "A000627",
-      "likes": null,
+      "likes": 29926,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000627"
     },
     {
       "brand": "메디큐브",
       "code": "A001925",
-      "likes": null,
+      "likes": 15892,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001925"
     },
     {
