@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:55:46.950385+09:00",
+  "updated_at": "2026-12-25T13:40:05.134488+09:00",
   "source": "oliveyoung.co.kr",
   "total_brands": 10,
   "brands": [
@@ -18,7 +18,7 @@
     {
       "brand": "메이크프렘",
       "code": "A002310",
-      "likes": 11407,
+      "likes": null,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002310"
     },
     {
@@ -36,13 +36,13 @@
     {
       "brand": "아누아",
       "code": "A003377",
-      "likes": null,
+      "likes": 24486,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003377"
     },
     {
       "brand": "토리든",
       "code": "A002820",
-      "likes": null,
+      "likes": 32289,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002820"
     },
     {
@@ -54,7 +54,7 @@
     {
       "brand": "메디큐브",
       "code": "A001925",
-      "likes": null,
+      "likes": 15942,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A001925"
     },
     {
