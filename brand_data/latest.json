@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:48:38.323391+09:00",
+  "updated_at": "2026-12-29T14:57:57.621321+09:00",
   "source": "oliveyoung.co.kr",
   "total_brands": 10,
   "brands": [
@@ -30,7 +30,7 @@
     {
       "brand": "메디힐",
       "code": "A000688",
-      "likes": 40267,
+      "likes": 40276,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000688"
     },
     {
@@ -60,7 +60,7 @@
     {
       "brand": "브링그린",
       "code": "A002253",
-      "likes": 29859,
+      "likes": null,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002253"
     }
   ]
