@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:23:34.992086+09:00",
+  "updated_at": "2027-01-02T13:53:43.831057+09:00",
   "source": "oliveyoung.co.kr",
   "total_brands": 10,
   "brands": [
@@ -36,19 +36,19 @@
     {
       "brand": "아누아",
       "code": "A003377",
-      "likes": 24569,
+      "likes": null,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A003377"
     },
     {
       "brand": "토리든",
       "code": "A002820",
-      "likes": 32357,
+      "likes": null,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A002820"
     },
     {
       "brand": "닥터지",
       "code": "A000627",
-      "likes": null,
+      "likes": 30034,
       "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000627"
     },
     {
